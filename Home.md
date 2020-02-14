@@ -81,9 +81,9 @@ Note: make sure port 5000 is unoccupied on the system
 ### Execute the service
 ```
 Note: make sure port 5010 is unoccupied on the system
- 1. open cmd/terminal in sessionmanagement directory
- 2. run 'npm install' command to install required packages
- 3. run 'node server.js' command to start the service
+ 1. open the directory in Spring Tool Suite.
+ 2. Click on run -maven clean Install .
+ 3. Once build is success run it as Spring Boot Application.
 ```
 
 ## 6. API Gateway
