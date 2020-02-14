@@ -24,10 +24,9 @@ git clone -b integration https://github.com/airavata-courses/Noodle.git
 
  
 # Setting up kafka and zookeeper
-```
+
 Please follow the instructions mentioned in the [link](https://medium.com/@shaaslam/installing-apache-kafka-on-windows-495f6f2fd3c8)
 
-```
 
 
 # Setting up each microservice
