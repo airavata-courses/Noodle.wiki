@@ -86,7 +86,7 @@ Note: make sure port 5010 is unoccupied on the system
  3. run 'node server.js' command to start the service
 ```
 
-## 6. API
+## 6. API Gateway
 
 ### Execute the service
 ```
@@ -97,7 +97,7 @@ Note: make sure port 5000 is unoccupied on the system
 ```
 
 
-## 7.User Interface
+## 7. User Interface
 
 ### Execute the service
 ```
