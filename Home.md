@@ -46,7 +46,7 @@ Note: make sure port 5000 is unoccupied on the system
 
 ### Execute the service
 ```
- 1. open a new cmd/terminal in dataRetrieval directory
+ 1. open a new cmd/terminal in dataretrieval directory
  2. run 'python app.py db init' 
  3. run 'python app.py db migrate'
  4. run 'python app.py db upgrade'
@@ -81,7 +81,7 @@ Note: make sure port 5000 is unoccupied on the system
 ### Execute the service
 ```
 Note: make sure port 5010 is unoccupied on the system
- 1. open cmd/terminal in sessionManagement directory
+ 1. open cmd/terminal in sessionmanagement directory
  2. run 'npm install' command to install required packages
  3. run 'node server.js' command to start the service
 ```
