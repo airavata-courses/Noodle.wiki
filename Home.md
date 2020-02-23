@@ -47,7 +47,7 @@ git clone -b integration https://github.com/airavata-courses/Noodle.git
 Please follow the instructions mentioned in the [link](https://medium.com/@shaaslam/installing-apache-kafka-on-windows-495f6f2fd3c8)
 
 In kafka installed directory,  please go the config folder and make the following changes<br>
-In /config/server.properties add the following line
+In /config/server.properties add the following line<br>
 listeners=PLAINTEXT://127.0.0.1:9092
 
 Create the following topics in kafka 
