@@ -18,14 +18,47 @@ git clone -b integration https://github.com/airavata-courses/Noodle.git
 4. [Spring Boot](https://spring.io/tools3/sts/all)
 5. [Maven](https://maven.apache.org/download.cgi)
 6. [MongoDB](https://www.mongodb.com/download-center/community)
-7. [PostgreSQL](https://www.postgresql.org/)
+7. [PostgreSQL](https://www.postgresql.org/) - Please ensure you set the      password as idontknow.3 while installing postgresql
 8. [Flask](https://pypi.org/project/Flask/)
  
+### Kindly install all libraries mentioned using  - pip install  [library-name]
+
+1.flask
+2.flask_sqlalchemy
+3.flask_script
+4.flask_migrate
+5.json
+6.kafka-python
+7.boto3
+8.metpy
+9.psycopg2
+
+
+### After installing PostgreSQL , open pgAdmin and create the following databases 
+
+1.retrievedb
+2.processdb
+3.sessiondb
+4.modeldb
 
  
 # Setting up kafka and zookeeper
 
 Please follow the instructions mentioned in the [link](https://medium.com/@shaaslam/installing-apache-kafka-on-windows-495f6f2fd3c8)
+
+In kafka installed directory,  please go the config folder and make the following changes
+In /config/server.properties add the following line
+listeners=PLAINTEXT://127.0.0.1:9092
+
+Create the following topics in kafka 
+
+1.data-retrieve
+2.retrieved-data
+3.processed-data
+4.retrieve-session
+5.process-session
+6.model-session
+7.current-status
 
 
 
