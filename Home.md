@@ -13,7 +13,7 @@ git clone -b integration https://github.com/airavata-courses/Noodle.git
 [After all installations, please add the appropriate folder to the path variable of your system as per requirements. You can find the instructions for the same in the links provided below.]
 
 1. [NodeJS](https://nodejs.org/en/download/)
-2. [Python](https://www.python.org/downloads/)
+2. [Python](https://www.python.org/downloads/)  - Please ensure your python version is greater than 3.7.0
 3. [Java](https://java.com/en/download/manual.jsp)
 4. [Spring Boot](https://spring.io/tools3/sts/all)
 5. [Maven](https://maven.apache.org/download.cgi)
