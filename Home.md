@@ -100,7 +100,7 @@ $ psql
 ```
 # Setting up kafka and zookeeper
 Set up Zookeeper and kafka :
-> Kafka version - kafka_2.13-2.4.0 , Zookerper version  - zookeeper-3.5.7
+> Kafka version - kafka_2.13-2.4.0 , Zookerper version  - zookeeper-3.5.7<br>
 > [Windows Users](https://medium.com/@shaaslam/installing-apache-kafka-on-windows-495f6f2fd3c8)<br>
 > [Zookeeper Ubuntu Users](https://medium.com/@ryannel/installing-zookeeper-on-ubuntu-9f1f70f22e25)<br>
 > [Kafka Ubuntu Users](https://hevodata.com/blog/how-to-install-kafka-on-ubuntu/) 
