@@ -22,8 +22,9 @@ git clone -b integration https://github.com/airavata-courses/Noodle.git
 6. [MongoDB](https://www.mongodb.com/download-center/community) :<br>
    [MongoDB Ubuntu guide](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-16-04) will be helpful for smooth installation of MongoDB in Ubuntu 16+.
 7. [PostgreSQL](https://www.postgresql.org/) :<br>
+   [PostgreSQL Ubuntu Guide](https://computingforgeeks.com/install-postgresql-12-on-ubuntu/) will be helpful for smooth      installation of PostgreSQL in Ubuntu 16+ .<br>
     Please ensure your PostgreSQL version is 12, and  set the password as idontknow.3 while installing.
-   [PostgreSQL Ubuntu Guide](https://computingforgeeks.com/install-postgresql-12-on-ubuntu/) will be helpful for smooth installation of PostgreSQL in Ubuntu 16+ .
+   
 
  
 ### Kindly install all libraries mentioned using  - pip install  [library-name]
