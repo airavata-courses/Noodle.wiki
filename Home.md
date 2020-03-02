@@ -14,14 +14,15 @@ git clone -b integration https://github.com/airavata-courses/Noodle.git
 
 1. [NodeJS](https://nodejs.org/en/download/)
 2. [Python](https://www.python.org/downloads/) : <br>
-    Please ensure your python version is greater than 3.7.0
+    Please ensure your python version is greater than 3.7.0.
 3. [Java](https://java.com/en/download/manual.jsp) : <br>
-   Please ensure your java version is 13
+   Please ensure your java version is 13.
 4. [Spring Boot](https://spring.io/tools3/sts/all)
 5. [Maven](https://maven.apache.org/download.cgi)
 6. [MongoDB](https://www.mongodb.com/download-center/community)
 7. [PostgreSQL](https://www.postgresql.org/) :<br>
-    Please ensure your PostgreSQL version is 12, and  set the password as idontknow.3 while installing PostgreSQL
+    Please ensure your PostgreSQL version is 12, and  set the password as idontknow.3 while installing PostgreSQL.
+    [PostgreSQL Ubuntu Guide] will be helpful for smooth installation of PostgreSQL .
 
  
 ### Kindly install all libraries mentioned using  - pip install  [library-name]
