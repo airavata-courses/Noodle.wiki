@@ -21,8 +21,8 @@ git clone -b integration https://github.com/airavata-courses/Noodle.git
 5. [Maven](https://maven.apache.org/download.cgi)
 6. [MongoDB](https://www.mongodb.com/download-center/community)
 7. [PostgreSQL](https://www.postgresql.org/) :<br>
-    Please ensure your PostgreSQL version is 12, and  set the password as idontknow.3 while installing PostgreSQL.
-    [PostgreSQL Ubuntu Guide] will be helpful for smooth installation of PostgreSQL .
+    Please ensure your PostgreSQL version is 12, and  set the password as idontknow.3 while installing.
+   [PostgreSQL Ubuntu Guide](https://computingforgeeks.com/install-postgresql-12-on-ubuntu/) will be helpful for smooth installation of PostgreSQL .
 
  
 ### Kindly install all libraries mentioned using  - pip install  [library-name]
