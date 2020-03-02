@@ -17,9 +17,11 @@ Few Points to note :
     2. Please ensure your java version is 13.
     3. Please ensure your PostgreSQL version is 12.
     4. Please set your PostgreSQL password as idontknow.3
-    5. After all installations, please add the appropriate folder to the path variable of your system as per requirements.
-    6. You can easily find the installation instructions at the provided link.
-    7. You can find the instructions for the same in the links provided below.
+    5. You can easily find the installation instructions at the provided link.
+    6. You can find the instructions for the same in the links provided below.
+    7. After all installations, please add the appropriate folder to the path variable
+       of your system as per requirements.
+
    
 ```
 
