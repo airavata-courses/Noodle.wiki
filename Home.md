@@ -1,6 +1,9 @@
 Welcome to the Noodle wiki!
 
-# Getting Started
+## System Architecture 
+![System Architecture](https://github.com/airavata-courses/Noodle/blob/master/System%20Architecture.PNG)
+
+## Getting Started
 
 This document is a step-by-step guide to have the system up and running on your machines.
 
@@ -54,15 +57,15 @@ Few Points to note :
 $ sudo pip install virtualenv
 $ sudo virtualenv  microservices
 $ cd microcervices
-$ sudo pip install flask
-$ sudo pip install flask_script
-$ sudo pip install flask_migrate
-$ sudo pip install flask_sqlalchemy
-$ sudo pip install jsons
-$ sudo pip install kafka-python
-$ sudo pip install boto3
-$ sudo pip install metpy
-$ sudo pip install psycopg2 / sudo pip install psycopg2-binary 
+$ microcervices > sudo pip install flask
+$ microcervices > sudo pip install flask_script
+$ microcervices > sudo pip install flask_migrate
+$ microcervices > sudo pip install flask_sqlalchemy
+$ microcervices > sudo pip install jsons
+$ microcervices > sudo pip install kafka-python
+$ microcervices > sudo pip install boto3
+$ microcervices > sudo pip install metpy
+$ microcervices > sudo pip install psycopg2 / sudo pip install psycopg2-binary 
 
 ```
 
