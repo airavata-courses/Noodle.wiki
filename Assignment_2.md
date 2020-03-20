@@ -35,6 +35,17 @@ Jenkins - http://149.165.171.55:8080/
 * Username: noodlemaster
 * Password: noodlemaster
 
+## Getting Started
+
+The application is already deployed on Jetstream instances which can be accessed by going to http://149.165.171.65:31505/
+
 Control Flow ::
 1. Utilizes github webhook to build docker image and upload it on DockerHub corresponding to the branch on which the change is pushed.
 2. After this job is executed, triggers Kubernetes master to deploy the new docker image.
+
+## Steps to test Fault Tolerance
+1.	Log on to our Kubernetes dashboard.
+
+2.	From the menu on the left side, select **pods**. Here you can see all the pods that have been deployed by the Kubernetes. 
+3.	Click on any pod of your choice and on the top right corner of the screen click on **Delete** to delete it.
+4.	You will see a new container automatically being created and a new pod will soon be running on this container.
