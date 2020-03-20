@@ -79,7 +79,15 @@ kubectl delete pod $POD_NAME
 ```
 This should delete the pod and then list the pods to see that the pod would have restarted with an age of < 1 minute. 
 
+## Steps to test Fault Tolerance
+* using kubectl command ::
+```
+kubectl get po
+```
+* Here you can see all the pods that have been deployed by the Kubernetes.
+ ```
+kubectl delete pod $POD_NAME
 
-2.	From the menu on the left side, select **pods**. Here you can see all the pods that have been deployed by the Kubernetes. 
-3.	Click on any pod of your choice and on the top right corner of the screen click on **Delete** to delete it.
-4.	You will see a new container automatically being created and a new pod will soon be running on this container.
+```
+* Now select the pod to delete it.
+* You will see a new container automatically being created and a new pod will soon be running on this container.
