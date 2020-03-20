@@ -23,9 +23,9 @@ The following micro-services have been dockerized::
 
 [DockerHub](https://hub.docker.com/)
 
-Docker hub credentials: 
-Username: nayeemullahbaig
-Password: noodlemaster12
-Repository name: noodle
+Docker hub credentials:: 
+* Username: nayeemullahbaig
+* Password: noodlemaster12
+$ Repository name: noodle
 
 Whenever there is a push in the development branch, Jenkins builds the docker images of the corresponding microservice branch and uploads it to Docker Hub.
