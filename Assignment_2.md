@@ -35,14 +35,14 @@ Jenkins - http://149.165.171.55:8080/
 * Username: noodlemaster
 * Password: noodlemaster
 
+Control Flow ::
+1. Utilizes github webhook to build docker image and upload it on DockerHub corresponding to the branch on which the change is pushed.
+2. After this job is executed, triggers Kubernetes master to deploy the new docker image.
+
 ## Getting Started
 
 The application is already deployed on Jetstream instances which can be accessed by going to ::
 * http://149.165.171.65:31505/
-
-Control Flow ::
-1. Utilizes github webhook to build docker image and upload it on DockerHub corresponding to the branch on which the change is pushed.
-2. After this job is executed, triggers Kubernetes master to deploy the new docker image.
 
 ## Steps to test Fault Tolerance
 1.	Log on to our Kubernetes dashboard.
