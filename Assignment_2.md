@@ -26,6 +26,15 @@ The following micro-services have been dockerized::
 Docker hub credentials:: 
 * Username: nayeemullahbaig
 * Password: noodlemaster12
-$ Repository name: noodle
+* Repository name: noodle
 
 Whenever there is a push in the development branch, Jenkins builds the docker images of the corresponding microservice branch and uploads it to Docker Hub.
+
+## Jenkins
+Jenkins - http://149.165.171.55:8080/
+* Username: noodlemaster
+* Password: noodlemaster
+
+Control Flow ::
+1. Utilizes github webhook to build docker image and upload it on DockerHub corresponding to the branch on which the change is pushed.
+2. After this job is executed, triggers Kubernetes master to deploy the new docker image.
