@@ -63,7 +63,7 @@ The application is already deployed on Jetstream instances which can be accessed
 
 1.) See deployed pods :
 ```
-kubectl get po
+kubectl get pods
 ```
 This should list down all the deployed microservices and their pods with their status, no. of restarts and age.
 
@@ -84,12 +84,18 @@ kubectl logs $POD_NAME
 kubectl delete pod $POD_NAME
 
 ```
+5.) Delete all pods for testing :
+
+```
+kubectl delete --all pods
+
+```
 This should delete the pod and then list the pods to see that the pod would have restarted with an age of < 1 minute. 
 
 ## Steps to test Fault Tolerance
 * using kubectl command ::
 ```
-kubectl get po
+kubectl get pods
 ```
 * Here you can see all the pods that have been deployed by the Kubernetes.
  ```
