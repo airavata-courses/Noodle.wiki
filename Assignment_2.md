@@ -35,7 +35,7 @@ Jenkins - http://149.165.171.55:8080/
 * Username: noodlemaster
 * Password: noodlemaster
 
-Control Flow ::
+Flow ::
 1. Utilizes github webhook to build docker image and upload it on DockerHub corresponding to the branch on which the change is pushed.
 2. After this job is executed, triggers Kubernetes master to deploy the new docker image.
 
