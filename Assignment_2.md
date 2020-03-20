@@ -45,7 +45,12 @@ The application is already deployed on Jetstream instances which can be accessed
 * http://149.165.171.65:31505/
 
 ## Steps to test Fault Tolerance
-1.	Log on to our Kubernetes dashboard.
+* For accessing the deployed microservice, you will require the private ssh key.
+* SSH into the master instance using the following command :
+```
+ ssh ubuntu@149.165.171.65
+
+```
 
 2.	From the menu on the left side, select **pods**. Here you can see all the pods that have been deployed by the Kubernetes. 
 3.	Click on any pod of your choice and on the top right corner of the screen click on **Delete** to delete it.
