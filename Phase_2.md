@@ -48,6 +48,8 @@ Flow ::
 * Build Kubernetes pods from docker hub 
 
 ## Getting Started
+The Release branch :: 
+* Integration (https://github.com/airavata-courses/Noodle/tree/integration)
 The application is already deployed on Jetstream instances which can be accessed by going to ::
 * http://149.165.171.65:31505/
 
