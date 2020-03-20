@@ -37,7 +37,8 @@ Jenkins - http://149.165.171.55:8080/
 
 ## Getting Started
 
-The application is already deployed on Jetstream instances which can be accessed by going to http://149.165.171.65:31505/
+The application is already deployed on Jetstream instances which can be accessed by going to ::
+* http://149.165.171.65:31505/
 
 Control Flow ::
 1. Utilizes github webhook to build docker image and upload it on DockerHub corresponding to the branch on which the change is pushed.
