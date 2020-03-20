@@ -53,6 +53,7 @@ The application is already deployed on Jetstream instances which can be accessed
 ```
 #### KubeCTL commands :
 * We can try the following commands ::
+*
 1.) See deployed pods :
 ```
 kubectl get po
