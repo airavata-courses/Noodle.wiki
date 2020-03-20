@@ -44,7 +44,7 @@ Flow ::
 The application is already deployed on Jetstream instances which can be accessed by going to ::
 * http://149.165.171.65:31505/
 
-## Steps to test Fault Tolerance
+## Testing Kubernetes
 * For accessing the deployed microservice, you will require the private ssh key.
 * SSH into the master instance using the following command :
 ```
