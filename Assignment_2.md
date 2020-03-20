@@ -6,7 +6,7 @@ Welcome to the Noodle wiki!
 
 ## Tasks accomplished in this milestone
 -	Containerization of each service using Docker
-* Dockerized-Gateway-API
+ * Dockerized-Gateway-API
 * Dockerized-Front-End
 * Dockerized-Data-Retrieval
 * Dockerized-Session-Management
