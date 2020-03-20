@@ -39,8 +39,15 @@ Flow ::
 1. Utilizes github webhook to build docker image and upload it on DockerHub corresponding to the branch on which the change is pushed.
 2. After this job is executed, triggers Kubernetes master to deploy the new docker image.
 
-## Getting Started
 
+## Flow
+* Push commit to github repository 
+* Trigger to jenkins job to build the jenkins file 
+* Runs preliminary tests
+* If passed, publish to docker hub 
+* Build Kubernetes pods from docker hub 
+
+## Getting Started
 The application is already deployed on Jetstream instances which can be accessed by going to ::
 * http://149.165.171.65:31505/
 
