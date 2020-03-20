@@ -51,6 +51,33 @@ The application is already deployed on Jetstream instances which can be accessed
  ssh ubuntu@149.165.171.65
 
 ```
+#### KubeCTL commands :
+* We can try the following commands ::
+1.) See deployed pods :
+```
+kubectl get po
+```
+This should list down all the deployed microservices and their pods with their status, no. of restarts and age.
+
+2.) To check the running services : 
+```
+kubectl get svc
+```
+3.) See logs of pods :
+
+```
+kubectl logs $POD_NAME
+
+```
+
+4.) Delete a pod for testing :
+
+```
+kubectl delete pod $POD_NAME
+
+```
+This should delete the pod and then list the pods to see that the pod would have restarted with an age of < 1 minute. 
+
 
 2.	From the menu on the left side, select **pods**. Here you can see all the pods that have been deployed by the Kubernetes. 
 3.	Click on any pod of your choice and on the top right corner of the screen click on **Delete** to delete it.
