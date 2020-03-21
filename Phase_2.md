@@ -54,6 +54,15 @@ The Release branch ::
 The application is already deployed on Jetstream instances which can be accessed by going to ::
 * http://149.165.171.65:31505/
 
+### Kubernetes clusters
+
+We have 1 master node and 3 worker nodes.
+
+* **Master** 149.165.171.65     user=ubuntu
+* **Worker1** 149.165.171.49    user=ubuntu
+* **Worker2** 149.165.171.79    user=ubuntu
+* **Worker3** 149.165.171.40     user=ubuntu
+
 ## Testing Kubernetes
 * For accessing the deployed microservice, you will require the private ssh key.
 * SSH into the master instance using the following command :
