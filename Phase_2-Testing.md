@@ -23,6 +23,20 @@ These are the following testing results ::
 
 ## 5 Replica 
 ### 3000 requests
+
 ![UI Img](https://github.com/airavata-courses/Noodle/blob/integration/Screenshots/api_5_3000_graph.png)
 
+![UI Img](https://github.com/airavata-courses/Noodle/blob/integration/Screenshots/api_5_3000_table.png)
+
+### 10,000 requests
+
+![UI Img](https://github.com/airavata-courses/Noodle/blob/integration/Screenshots/api_5_10000.png)
+
+![UI Img](https://github.com/airavata-courses/Noodle/blob/integration/Screenshots/api_5_10000_table.png)
+
+### 20,000 requests
+
+![UI Img](https://github.com/airavata-courses/Noodle/blob/integration/Screenshots/api_5_20000_graph.png)
+
+![UI Img](https://github.com/airavata-courses/Noodle/blob/integration/Screenshots/api_5_20000_table.png)
 
