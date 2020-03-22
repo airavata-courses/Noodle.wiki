@@ -21,5 +21,8 @@ These are the following testing results ::
 ![UI Img](https://github.com/airavata-courses/Noodle/blob/integration/Screenshots/api_gateway_3_table.png)
 
 
-## 5 Replica & 3000 requests
+## 5 Replica 
+# 3000 requests
+![UI Img](https://github.com/airavata-courses/Noodle/blob/integration/Screenshots/api_5_3000_graph.png)
+
 
