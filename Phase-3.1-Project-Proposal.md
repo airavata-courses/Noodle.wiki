@@ -17,7 +17,11 @@ Our Problems ::
 ## Proposed Solution
 As mentioned above , we have planned to use the Service Mesh Technologies using Istio. 
 
-* We pl
+* It would make our application visible by providing the logging. Log the communication between multiple services.
+
+* Help us control the traffic load between multiple micro-services.
+
+* Help us add extra security by providing Certificate Management.
 
 
 
