@@ -3,21 +3,20 @@
 ## Problem statement
 So we would focus on deep - diving into and exploring the Service Mesh Technologies (Istio, LinkerD & Envoy Proxy). Use it's capabilities to solve our problems.
 
-Although our framework is currently being deployed on a Kubernetes cluster that offers in-built load balancing capabilities, we are experiencing unexplained failures. 
+Although our application is currently being deployed on a Kubernetes cluster that offers in-built load balancing capabilities, we are experiencing unexplained failures. 
 
 Our Problems ::
-- **Traffic Distribution** - Have to come up with an intelligent system to control the flow of traffic between the various services.
+- **Traffic Distribution** - Have to effectively deal with traffic between the different versions of services.
 
-- **Load Balancing** - Have to work on an optimized technique for our application.
+- **Load Balancing** - We are facing load balancing issues with API Gateway over huge number of requests which is leading to gateway failures.
 
-- **Logging** - Able to log the performed actions , can be helpful in detecting cause of failure. Debugging the errors would be quick.
+- **Logging** - Able to log the states of applications at various stages would help in tracking the initial request ,which was done is CustOS , which keeps track of calls.
 
-- **Secure service-to-service communication** - The communication between microservices is not encrypted and thus increasing the security vulnerability of the web application. 
 
 ## Proposed Solution
-As mentioned above , we have planned to use the Service Mesh Technologies using Istio. 
+As mentioned above , we have planned to use the Service Mesh Technologies - LinkerD/Istio. 
 
-* It would make our application visible by providing the logging. Log the communication between multiple services.
+*
 
 * Help us control the traffic load between multiple micro-services.
 
