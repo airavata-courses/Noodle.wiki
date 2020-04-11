@@ -23,6 +23,8 @@ As mentioned above , we have planned to use the Service Mesh Technologies using 
 
 * Help us add extra security by providing Certificate Management.
 
+## Plan 
+Service meshes are a novel, but beneficial technology for developers itching to solve the many problems that result from running a containerized microservice architecture. Fundamentally, service meshes solve the problem of discovering, and routing calls to, the best service instance. Aside from “linking” services, however, service meshes can also provide developers with valuable observability, traffic control and security benefits
 
 
 
