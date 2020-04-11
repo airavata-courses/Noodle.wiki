@@ -8,7 +8,7 @@ So we would like address  these issues by exploring the Service Mesh layers  - I
 ## Proposed Solution
 - **Traffic Distribution** - Service mesh helps us to effectively deal with traffic between the different versions of services.
 - **Load Balancing** - Services mesh offers a robust mechanism for load balancing  .
-- ** Security  & Authorization**  - Service authorizations ,inter-service restrictions can be used through service mesh .
+- **Security  & Authorization**  - Service authorizations ,inter-service restrictions can be used through service mesh .
 
 ## Plan 
 1. Initially we would like to implement the sidecar pattern across all our services .
