@@ -14,7 +14,10 @@ Our Problems ::
 
 - **Secure service-to-service communication** - The communication between microservices is not encrypted and thus increasing the security vulnerability of the web application. 
 
- 
+## Proposed Solution
+As mentioned above , we have planned to use the Service Mesh Technologies using Istio. 
+
+* We pl
 
 
 
