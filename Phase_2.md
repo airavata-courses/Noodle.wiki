@@ -31,8 +31,8 @@ Docker hub credentials::
 Whenever there is a push in the development branch, Jenkins builds the docker images of the corresponding microservice branch and uploads it to Docker Hub.
 
 ## Jenkins
-Jenkins - http://149.165.168.99:8080/
-* Username: noodlemaster
+Jenkins - http://149.165.168.118:8080/
+* Username: admin
 * Password: noodlemaster
 
 Flow ::
@@ -52,16 +52,15 @@ The Release branch ::
 * Integration (https://github.com/airavata-courses/Noodle/tree/integration)
 
 The application is already deployed on Jetstream instances which can be accessed by going to ::
-* http://149.165.171.65:31505/
+* http://149.165.168.99:32616/
 
 ### Kubernetes clusters
 
 We have 1 master node and 3 worker nodes.
 
-* **Master** 149.165.171.65     user=ubuntu
-* **Worker1** 149.165.171.49    user=ubuntu
-* **Worker2** 149.165.171.79    user=ubuntu
-* **Worker3** 149.165.171.40     user=ubuntu
+* **Master** 149.165.168.99     user=ubuntu
+* **Worker1** 149.165.169.26    user=ubuntu
+* **Worker2** 149.165.168.142    user=ubuntu
 
 ## Testing Kubernetes
 * For accessing the deployed microservice, you will require the private ssh key.
