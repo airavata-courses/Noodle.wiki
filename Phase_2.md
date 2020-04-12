@@ -31,7 +31,7 @@ Docker hub credentials::
 Whenever there is a push in the development branch, Jenkins builds the docker images of the corresponding microservice branch and uploads it to Docker Hub.
 
 ## Jenkins
-Jenkins - http://149.165.171.55:8080/
+Jenkins - http://149.165.168.99:8080/
 * Username: noodlemaster
 * Password: noodlemaster
 
