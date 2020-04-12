@@ -66,7 +66,7 @@ We have 1 master node and 3 worker nodes.
 * For accessing the deployed microservice, you will require the private ssh key.
 * SSH into the master instance using the following command :
 ```
- ssh ubuntu@149.165.171.65
+ ssh ubuntu@149.165.168.99
 
 ```
 #### KubeCTL commands :
