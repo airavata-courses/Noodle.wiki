@@ -40,6 +40,8 @@ So, we have evaluated our results through Jmeter, where we have sent huge volume
 ![More](https://github.com/airavata-courses/Noodle/blob/master/api-gateway3.PNG) 
 
 
+## Conculsion 
+As mentioned earlier we have observed an improvement in our error rate for 3000 samples from 60 % to 37.98% when we have routed traffic to different versions for our api gateway which was highly unstable as the traffic increased .
 
 
 
