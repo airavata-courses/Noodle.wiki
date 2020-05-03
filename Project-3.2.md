@@ -14,8 +14,8 @@ We have followed the Istios official documentation for installation and understa
 
 1. [Istio Installation ](https://istio.io/docs/setup/install/istioctl/) 
 2. [Istio Sidecar](https://istio.io/docs/setup/additional-setup/sidecar-injection/) -Sidecar Injection for our deployments 
-3. [Circuit Breaking]( https://istio.io/docs/tasks/traffic-management/circuit-breaking/) - We have created virtual services for our UI,API Gateway,Session Service, and User Management and routed traffic to different deployment versions, we have specified the the destination rules for these deployments and added weights for each depolyment version which are essentially used to route traffic . - https://istio.io/docs/concepts/traffic-management/
-4. After injecting sidecars,creating gateway,virtual services and destination rules we worked on limiting the impact of failures, latency spikes, network issues by defining rules for circuit breaking which essentially limit the number of connections , number of requests per connection ,allowed pending connections etc. 
+3. [Traffic Shifting](https://istio.io/docs/concepts/traffic-management/) - We have created virtual services for our UI,API Gateway,Session Service, and User Management and routed traffic to different deployment versions, we have specified the the destination rules for these deployments and added weights for each depolyment version which are essentially used to route traffic .
+4.[Circuit Breaking]( https://istio.io/docs/tasks/traffic-management/circuit-breaking/) -  After injecting sidecars,creating gateway,virtual services and destination rules we worked on limiting the impact of failures, latency spikes, network issues by defining rules for circuit breaking which essentially limit the number of connections , number of requests per connection ,allowed pending connections etc. 
 5. Some of the samples are : 
 ![virtual services](https://github.com/airavata-courses/Noodle/blob/master/1.PNG)
 ![ciruit breaking rules](https://github.com/airavata-courses/Noodle/blob/master/2.PNG)
