@@ -27,6 +27,8 @@ We have worked on the visualization of our mesh and also visualize the traffic f
 ![user](https://github.com/airavata-courses/Noodle/blob/master/user.PNG)
                  User Service
 
+[Jaeger Tracing ](https://istio.io/docs/tasks/observability/distributed-tracing/jaeger/) - We also wanted to implement the tracing feature provided by the istios for tracking requests across the application .We did try to configure jaeger for our system to trace the requests across microservices, but unfortunately we our services weren't being detected by jaeger ,so a corresponding issue has been raised . [Jaeger Issue](https://github.com/airavata-courses/Noodle/issues/84)
+
 
 
 
