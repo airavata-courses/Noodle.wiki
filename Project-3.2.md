@@ -30,6 +30,12 @@ We have worked on the visualization of our mesh and also visualize the traffic f
 [Jaeger Tracing ](https://istio.io/docs/tasks/observability/distributed-tracing/jaeger/) - We also wanted to implement the tracing feature provided by the istios for tracking requests across the application .We did try to configure jaeger for our system to trace the requests across microservices, but unfortunately we our services weren't being detected by jaeger ,so a corresponding issue has been raised . [Jaeger Issue](https://github.com/airavata-courses/Noodle/issues/84)
 
 
+## Evaluation : 
+So, we have evaluated our results through Jmeter, where we have sent huge volumes of requests to our services and we could vizualize the traffic distribution . Initially we have restricted the number of connections for api-gateway service and later on relaxed the limit , the traffic flow and distribution changes can be observed from the images below.We have also noticed that our error rate for 3000 samples has decreased from 60 % to 37.98 % when we have routed traffic to different versions.
+![Less](https://github.com/airavata-courses/Noodle/blob/master/api-gateway.PNG) 
+
+![More](https://github.com/airavata-courses/Noodle/blob/master/api-gateway3.PNG) 
+
 
 
 
