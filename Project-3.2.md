@@ -46,7 +46,7 @@ As mentioned earlier we have observed an improvement in our error rate for 3000 
 
 ## Contribution 
 
-1. Naga Anjaneyulu - Worked on istio configuration,kiali configuration for mesh visualization, identifying the system issues and finding ways to leverage istio for resolving these issues , multiple version deployments, creating virtual services, implementing circuit breaking , designing destination rules .Have also worked on request tracing through Jaeger.
+a. Naga Anjaneyulu - Worked on istio configuration,kiali configuration for mesh visualization, identifying the system issues and finding ways to leverage istio for resolving these issues , multiple version deployments, creating virtual services, implementing circuit breaking , designing destination rules .Have also worked on request tracing through Jaeger.
 
 1. [Istio Configuration](https://github.com/airavata-courses/Noodle/issues/82) 
 2. [Jaeger Configuration](https://github.com/airavata-courses/Noodle/issues/84)
