@@ -14,13 +14,17 @@ We have followed the Istios official documentation for installation and understa
 
 1. [Istio Installation ](https://istio.io/docs/setup/install/istioctl/) 
 2. [Istio Sidecar](https://istio.io/docs/setup/additional-setup/sidecar-injection/) -Sidecar Injection for our deployments 
-3. [Traffic Shifting](https://istio.io/docs/concepts/traffic-management/) - We have created virtual services for our UI,API Gateway,Session Service, and User Management and routed traffic to different deployment versions, we have specified the the destination rules for these deployments and added weights for each depolyment version which are essentially used to route traffic .
-4. [Circuit Breaking]( https://istio.io/docs/tasks/traffic-management/circuit-breaking/) -  After injecting sidecars,creating gateway,virtual services and destination rules we worked on limiting the impact of failures, latency spikes, network issues by defining rules for circuit breaking which essentially limit the number of connections , number of requests per connection ,allowed pending connections etc. 
-5. Please find the yaml files here  -  a. [Destination Rules](https://github.com/airavata-courses/Noodle/blob/integration/kubedeploy/micro-dr.yaml)  b. [Virtual Services](https://github.com/airavata-courses/Noodle/blob/integration/kubedeploy/micro-vs.yaml)
-   
+3. [Traffic Shifting](https://istio.io/docs/concepts/traffic-management/) - We have created virtual services for our UI,API Gateway, Session Service, and User Management and routed traffic to different deployment versions, we have specified the destination rules for these deployments and added weights for each deployment version which are essentially used to route traffic .
+4. [Circuit Breaking]( https://istio.io/docs/tasks/traffic-management/circuit-breaking/) -  After injecting sidecars, creating a gateway, virtual services and destination rules we worked on limiting the impact of failures, latency spikes, network issues by defining rules for circuit breaking which essentially limit the number of connections, number of requests per connection, allowed pending connections etc. 
+5. Please find the YAML files here  -  a. [Destination Rules](https://github.com/airavata-courses/Noodle/blob/integration/kubedeploy/micro-dr.yaml)  b. [Virtual Services](https://github.com/airavata-courses/Noodle/blob/integration/kubedeploy/micro-vs.yaml)
 6.Here, we can check if the destination rules have been applied correctly. 
 ![API](https://github.com/airavata-courses/Noodle/blob/master/api-vs-dr.PNG)
 ![UI](https://github.com/airavata-courses/Noodle/blob/master/ui-dr-vs.PNG)
+### Additionally
+We have worked on the visualization of our mesh and also visualize the traffic flowing and the number of requests per second on a particular connection through kiali service . In these images we can observe that Uservervice has both virtual service and circuit breaking enabled as indicated by the node badges.
+![Mesh](https://github.com/airavata-courses/Noodle/blob/master/mesh.PNG)
+![user](https://github.com/airavata-courses/Noodle/blob/master/user.PNG)
+
 
 
 
