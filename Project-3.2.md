@@ -44,6 +44,19 @@ So, we have evaluated our results through Jmeter, where we have sent huge volume
 As mentioned earlier we have observed an improvement in our error rate for 3000 samples from 60 % to 37.98% when we have routed traffic to different versions for our api gateway which was highly unstable as the traffic increased .But, most of the microservices in data pipeline did not have dedicated kube services , since there wasn't need for it ,which prevented us from routing traffic for  multiple version deployments and resolve latency issues for our datapipeline .On eof the key takeways is , istio service mesh helps in adding another level of abstract layer and deal with design issues without worrying much about the compatability with our microservices .But, inorder to fully incorporate and test our system with istio , we have make changes to our system design and find better use cases.
 
 
+## Contribution 
+
+Naga Anjaneyulu - Worked on istio configuration,kiali configuration for mesh visualization, identifying the system issues and finding ways to leverage istio for resolving these issues , multiple version deployments, creating virtual services, implementing circuit breaking , designing destination rules .Have also worked on request tracing through Jaeger.
+
+1. [Istio Configuration](https://github.com/airavata-courses/Noodle/issues/82) 
+2. [Jaeger Configuration](https://github.com/airavata-courses/Noodle/issues/84)
+3. [Kiali Configuration](https://github.com/airavata-courses/Noodle/issues/83)
+4. [Virtual Services ](https://github.com/airavata-courses/Noodle/commit/e5166cd2da0c8b9e53a82374e4fc8c96bcb6cbca)
+5. [Deployment versioning](https://github.com/airavata-courses/Noodle/commit/e5166cd2da0c8b9e53a82374e4fc8c96bcb6cbca)
+6. [Multiple Versions](https://github.com/airavata-courses/Noodle/commit/e7f85f9ffd0857277737e6ad2ced1830f634f673)
+7. [Destination Rules for Traffic shifting](https://github.com/airavata-courses/Noodle/commit/a278881b9dac7756bd2096b7ff0007e3db1910ec)
+8. [Destination Rules for Circuit Breaking](https://github.com/airavata-courses/Noodle/commit/79b4bcb954d4d16eadfb33cd610158af40f9125f)
+
 
 
 
