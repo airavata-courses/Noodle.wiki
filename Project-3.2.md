@@ -2,10 +2,27 @@
 
 ## Final Problem statement
 
-Our application in its current form lacks several capabilities such as effective load balancing,traffic distribution among different versions of micro-services and limit the impact of failures through circuit breaking.We have noticed that our apigateway at times have become extremely unstable as the volume of traffic increased and often crashed and often our data pipeline crashes due to postgres data migrations and we did not have any mechanism in place to roll out and test our newer versions of our applications and direct traffic across version deployments  
-So we would like address  these issues by exploring the Service Mesh layers  - Istio, LinkerD and use the right one for application .
+Our application in its current form lacks several capabilities such as effective load balancing, traffic distribution among different versions of micro-services, and limit the impact of failures through circuit breaking. We have noticed that our API gateway at times have become extremely unstable as the volume of traffic increased and often crashed and often our data pipeline crashes due to Postgres data migrations and we did not have any mechanism in place to roll out and test our newer versions of our applications and direct traffic across version deployments and we have also noticed that as the traffic increased, multiple threads in our data pipeline resulted in deployment failures and latency issues .So we would like to address these issues by exploring the Service Mesh layers  - Istio and evaluate the performance.
 
 ## Differences from the earlier plan
+
+Earlier we also planned for service authorization during service to service communication, but we could not identify the apt use case for incorporating this feature for our system. We have also planned to compare different service mesh technologies , but could not do it due to the time constraints and configuring istios didn't go according to our plans.
+
+## Problem Statement Development- Methodology - Implementation
+
+We have followed the Istios official documentation for installation and understanding of various features.
+
+1. Installation: https://istio.io/docs/setup/install/istioctl/
+2. Sidecar Injection for our deployments - https://istio.io/docs/setup/additional-setup/sidecar-injection/
+3. We have created virtual services for our UI,API Gateway,Session Service, and User Management and routed traffic to different deployment versions, we have specified the the destination rules for these deployments and added weights for each depolyment version which are essentially used to route traffic . - https://istio.io/docs/concepts/traffic-management/
+4. After injecting sidecars,creating gateway,virtual services and destination rules we worked on limiting the impact of failures, latency spikes, network issues by defining rules for circuit breaking which essentially limit the number of connections , number of requests per connection ,allowed pending connections etc.  - https://istio.io/docs/tasks/traffic-management/circuit-breaking/
+5. Some of the samples are : 
+https://github.com/airavata-courses/Noodle/blob/master/1.PNG
+https://github.com/airavata-courses/Noodle/blob/master/2.PNG
+ 
+
+
+
 
 
 
