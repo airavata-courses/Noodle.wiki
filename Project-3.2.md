@@ -46,16 +46,16 @@ As mentioned earlier we have observed an improvement in our error rate for 3000 
 
 ## Contribution 
 
-a. Naga Anjaneyulu - Worked on istio configuration,kiali configuration for mesh visualization, identifying the system issues and finding ways to leverage istio for resolving these issues , multiple version deployments, creating virtual services, implementing circuit breaking , designing destination rules .Have also worked on request tracing through Jaeger.
+1. Naga Anjaneyulu - Worked on istio configuration,kiali configuration for mesh visualization, identifying the system issues and finding ways to leverage istio for resolving these issues , multiple version deployments, creating virtual services, implementing circuit breaking , designing destination rules .Have also worked on request tracing through Jaeger.
 
-1. [Istio Configuration](https://github.com/airavata-courses/Noodle/issues/82) 
-2. [Jaeger Configuration](https://github.com/airavata-courses/Noodle/issues/84)
-3. [Kiali Configuration](https://github.com/airavata-courses/Noodle/issues/83)
-4. [Virtual Services ](https://github.com/airavata-courses/Noodle/commit/e5166cd2da0c8b9e53a82374e4fc8c96bcb6cbca)
-5. [Deployment versioning](https://github.com/airavata-courses/Noodle/commit/e5166cd2da0c8b9e53a82374e4fc8c96bcb6cbca)
-6. [Multiple Versions](https://github.com/airavata-courses/Noodle/commit/e7f85f9ffd0857277737e6ad2ced1830f634f673)
-7. [Destination Rules for Traffic shifting](https://github.com/airavata-courses/Noodle/commit/a278881b9dac7756bd2096b7ff0007e3db1910ec)
-8. [Destination Rules for Circuit Breaking](https://github.com/airavata-courses/Noodle/commit/79b4bcb954d4d16eadfb33cd610158af40f9125f)
+a. [Istio Configuration](https://github.com/airavata-courses/Noodle/issues/82) 
+b. [Jaeger Configuration](https://github.com/airavata-courses/Noodle/issues/84)
+c. [Kiali Configuration](https://github.com/airavata-courses/Noodle/issues/83)
+d. [Virtual Services ](https://github.com/airavata-courses/Noodle/commit/e5166cd2da0c8b9e53a82374e4fc8c96bcb6cbca)
+e. [Deployment versioning](https://github.com/airavata-courses/Noodle/commit/e5166cd2da0c8b9e53a82374e4fc8c96bcb6cbca)
+f. [Multiple Versions](https://github.com/airavata-courses/Noodle/commit/e7f85f9ffd0857277737e6ad2ced1830f634f673)
+g. [Destination Rules for Traffic shifting](https://github.com/airavata-courses/Noodle/commit/a278881b9dac7756bd2096b7ff0007e3db1910ec)
+h. [Destination Rules for Circuit Breaking](https://github.com/airavata-courses/Noodle/commit/79b4bcb954d4d16eadfb33cd610158af40f9125f)
 
 
 
