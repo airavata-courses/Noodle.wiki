@@ -18,7 +18,9 @@ We have followed the Istios official documentation for installation and understa
 4. [Circuit Breaking]( https://istio.io/docs/tasks/traffic-management/circuit-breaking/) -  After injecting sidecars,creating gateway,virtual services and destination rules we worked on limiting the impact of failures, latency spikes, network issues by defining rules for circuit breaking which essentially limit the number of connections , number of requests per connection ,allowed pending connections etc. 
 5. Please find the yaml files here  -  a. [Destination Rules](https://github.com/airavata-courses/Noodle/blob/integration/kubedeploy/micro-dr.yaml)  b. [Virtual Services](https://github.com/airavata-courses/Noodle/blob/integration/kubedeploy/micro-vs.yaml)
    
-
+6.Here, we can check if the destination rules have been applied correctly. 
+![API](https://github.com/airavata-courses/Noodle/blob/master/api-vs-dr.PNG)
+![UI](https://github.com/airavata-courses/Noodle/blob/master/ui-dr-vs.PNG)
 
 
 
