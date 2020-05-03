@@ -23,8 +23,9 @@ We have followed the Istios official documentation for installation and understa
 ### Additionally
 We have worked on the visualization of our mesh and also visualize the traffic flowing and the number of requests per second on a particular connection through kiali service . In these images we can observe that Uservervice has both virtual service and circuit breaking enabled as indicated by the node badges.
 ![Mesh](https://github.com/airavata-courses/Noodle/blob/master/mesh.PNG)
+                  Service Mesh
 ![user](https://github.com/airavata-courses/Noodle/blob/master/user.PNG)
-
+                 User Service
 
 
 
