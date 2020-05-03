@@ -41,7 +41,7 @@ So, we have evaluated our results through Jmeter, where we have sent huge volume
 
 
 ## Conculsion 
-As mentioned earlier we have observed an improvement in our error rate for 3000 samples from 60 % to 37.98% when we have routed traffic to different versions for our api gateway which was highly unstable as the traffic increased .But, most of the microservices in data pipeline did not have dedicated kube services , since there wasn't need for it ,which prevented us from routing traffic for  multiple version deployments and resolve latency issues for our datapipeline .On eof the key takeways is , istio service mesh helps in adding another level of abstract layer and deal with design issues without worrying much about the compatability with our microservices .
+As mentioned earlier we have observed an improvement in our error rate for 3000 samples from 60 % to 37.98% when we have routed traffic to different versions for our api gateway which was highly unstable as the traffic increased .But, most of the microservices in data pipeline did not have dedicated kube services , since there wasn't need for it ,which prevented us from routing traffic for  multiple version deployments and resolve latency issues for our datapipeline .On eof the key takeways is , istio service mesh helps in adding another level of abstract layer and deal with design issues without worrying much about the compatability with our microservices .But, inorder to fully incorporate and test our system with istio , we have make changes to our system design and find better use cases.
 
 
 
