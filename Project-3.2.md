@@ -71,7 +71,7 @@ Our kiali console can be accessed at - http://149.165.168.99:32445/kiali/ <br>
 ## Evaluation : 
 1. So, we have evaluated our results through Jmeter, where we have sent huge volumes of requests to our services and we could visualize the traffic distribution. 
 2. Initially we have restricted the number of connections for api-gateway service and later on relaxed the limit, the traffic flow and distribution changes can be observed from the images below.
-3. We have also noticed that our error rate for 3000 samples has decreased from 60 % to 37.98 % when we have routed traffic to different versions.
+3. We have also noticed that our error rate for 3000 samples has decreased from 60 % to 39.52 % when we have routed traffic to different versions.
 ![evaluation](https://github.com/airavata-courses/Noodle/blob/master/evaluation.PNG)
 
 
@@ -85,7 +85,7 @@ Our kiali console can be accessed at - http://149.165.168.99:32445/kiali/ <br>
 ## Conculsion 
 ![Datapipeline](https://github.com/airavata-courses/Noodle/blob/master/complete-sys.PNG)
 
-1. As mentioned earlier we have observed an improvement in our error rate for 3000 samples from 60 % to 37.98% when we have routed traffic to different versions for our api gateway which was highly unstable as the traffic increased .
+1. As mentioned earlier we have observed an improvement in our error rate for 3000 samples from 60 % to 39.52% when we have routed traffic to different versions for our api gateway which was highly unstable as the traffic increased .
 2. But, most of the microservices in data pipeline did not have dedicated kube services , since there wasn't need for it ,which prevented us from routing traffic for  multiple version deployments and resolve latency issues for our datapipeline .
 3. If they were having dedicated kube-services, we could have created virtual services and could have written dedicated traffic management roules and deploy multiple versions of these services and prevented failures in the pipeline as it is evident from the above image where our data-retrieveal service failed on high number of requests .
 
