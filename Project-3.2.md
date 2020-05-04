@@ -71,6 +71,12 @@ As mentioned earlier we have observed an improvement in our error rate for 3000 
 2. [Virtual Services ](https://github.com/airavata-courses/Noodle/commit/ae62d33cb4335db563253e090bdebfe84f050522)
 3. [Jmeter Testing](https://github.com/airavata-courses/Noodle/commit/91493483a5f103b8dd6124de764449e636951dd6#diff-e011dc737bb8110f3b2c59608a213a7c)
 
+#### Nayeemullah Baig
+- Worked on setting up Kiali dashboard, virtual services , testing circuit breaking , implementing destination rules.
+- Had discussions about accessing Kiali with NodePort
+1. [Canary deployment changes](https://github.com/airavata-courses/Noodle/commit/330209cbab01eef89357b886be0cc2165864ddae)
+2. Setup Istio locally and tested the services frontend, api gateway and user management. 
+
 
 
 
