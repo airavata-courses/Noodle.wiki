@@ -55,7 +55,7 @@ b. [Virtual Services](https://github.com/airavata-courses/Noodle/blob/integratio
 ![API](https://github.com/airavata-courses/Noodle/blob/master/api-vs-dr.PNG)
 ![UI](https://github.com/airavata-courses/Noodle/blob/master/ui-dr-vs.PNG)
 ### Additionally
-We have worked on the visualization of our mesh and also visualize the traffic flowing and the number of requests per second on a particular connection through kiali service . In these images we can observe that Uservervice has both virtual service and circuit breaking enabled as indicated by the node badges.<br>
+1. We have worked on the visualization of our mesh and also visualize the traffic flowing and the number of requests per second on a particular connection through kiali service . In these images we can observe that Uservervice has both virtual service and circuit breaking enabled as indicated by the node badges.<br>
 Our kiali console can be accessed at - http://149.165.168.99:32445/kiali/ <br>
 **user name : admin**<br>
 **password : noodle**
@@ -64,7 +64,7 @@ Our kiali console can be accessed at - http://149.165.168.99:32445/kiali/ <br>
 ![user](https://github.com/airavata-courses/Noodle/blob/master/user.PNG)
                  User Service
 
-[Jaeger Tracing ](https://istio.io/docs/tasks/observability/distributed-tracing/jaeger/) - We also wanted to implement the tracing feature provided by the istios for tracking requests across the application . We did try to configure jaeger for our system to trace the requests across microservices, but unfortunately  our services weren't being detected by jaeger ,so a corresponding issue has been raised. [Jaeger Issue](https://github.com/airavata-courses/Noodle/issues/84)
+2. [Jaeger Tracing ](https://istio.io/docs/tasks/observability/distributed-tracing/jaeger/) - We also wanted to implement the tracing feature provided by the istios for tracking requests across the application . We did try to configure jaeger for our system to trace the requests across microservices, but unfortunately  our services weren't being detected by jaeger ,so a corresponding issue has been raised. [Jaeger Issue](https://github.com/airavata-courses/Noodle/issues/84)
 
 
 ## Evaluation : 
