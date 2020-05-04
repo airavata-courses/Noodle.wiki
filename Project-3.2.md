@@ -65,7 +65,7 @@ As mentioned earlier we have observed an improvement in our error rate for 3000 
 
 
 #### Rutvik Parvataneni 
-- Worked on setting up Kiali , virtual services , testing circuit breaking , implementing destination rules and testing load on services using Jmeter.
+- Worked on setting up Kiali , virtual services , testing circuit breaking , implementing destination rules and testing load on services using Jmeter (varying number of threads, ramp-up time, loop-count).
 
 1. [circuit breaking destination rules](https://github.com/airavata-courses/Noodle/commit/3400e64d38c84e3a3b9243cbefc363bf7e2937e3)
 2. [Virtual Services ](https://github.com/airavata-courses/Noodle/commit/ae62d33cb4335db563253e090bdebfe84f050522)
