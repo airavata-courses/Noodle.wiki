@@ -63,6 +63,9 @@ As mentioned earlier we have observed an improvement in our error rate for 3000 
 8. [Destination Rules for Circuit Breaking](https://github.com/airavata-courses/Noodle/commit/79b4bcb954d4d16eadfb33cd610158af40f9125f)
 
 
+2. Rutvik Parvataneni - Worked on setting up Kiali , virtual services , testing circuit breaking , implementing destination rules and testing load on services using Jmeter.
+
+1. 
 
 
 
