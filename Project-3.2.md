@@ -14,30 +14,30 @@ One of the key drivers for problem statement developement was the whitepapers sh
 detailed introduction to service mesh and the need for service mesh .
 
 The references to white papers are : 
-1. [Service Mesh](https://www.hashicorp.com/resources/modern-service-networking-cloud-microservices/)
-2. [Service Mesh Networking](https://www.hashicorp.com/resources/service-mesh-microservices-networking/)
+1. [Modern Service Networking for Cloud and Microservices](https://www.hashicorp.com/resources/modern-service-networking-cloud-microservices/) - Service Discovery for the Cloud Operating Model
+2. [Service mesh and microservices networking](https://www.hashicorp.com/resources/service-mesh-microservices-networking/)
 
 Apart from these papers , we have also referred the usecase of CustOS ,where the envoy-side car pattern was used, which has helped refine our understanding of various features which we can incorporate, some weren't feasible for our application due to the messaging protocols we were using .
 
 The reference to the CustOS paper is here : 
-1. [Custos Paper](https://iu.instructure.com/courses/1857048/discussion_topics/9294043) 
+1. [Custos: Security Middleware for Science Gateways](https://iu.instructure.com/courses/1857048/discussion_topics/9294043) 
 
 Later, we also stumbled upon using kafka with service mesh, we were trying to understand if these two complement each other or does istio support kafka protocols . After discussing with the professor during the classes and some meaningful research, we were convinced to use Istio for implementing service mesh.
 
 The references to Kafka-Service mesh is here : 
-1. [Kafka - Service Mesh](https://www.kai-waehner.de/blog/2019/09/24/cloud-native-apache-kafka-kubernetes-envoy-istio-linkerd-service-mesh/)
-2. [Kafka and Service Mesh](https://www.youtube.com/watch?v=Fi292CqOm8A)
+1. [Service Mesh and Cloud-Native Microservices with Apache Kafka, Kubernetes and Envoy, Istio, Linkerd](https://www.kai-waehner.de/blog/2019/09/24/cloud-native-apache-kafka-kubernetes-envoy-istio-linkerd-service-mesh/)
+2. [Kafka and The Service Mesh | Gwen Shapira, Confluent](https://www.youtube.com/watch?v=Fi292CqOm8A)
 3. [Service Mesh vs Kafka ](https://medium.com/@javier.ramos1/service-mesh-vs-kafka-f60c00044f20)
 
 ## Methodology 
 
 1. Initially ,we have installed istios, configured istios ingress gateways and also configured kiali for vizulizing service mesh .
-2.Then we have focussed on injecting side-cars for our deployments.We have preferred using automatic injection mechanism , where a sidecar injection is done automatically when a microservice is deployed.
+2. Then we have focussed on injecting side-cars for our deployments.We have preferred using automatic injection mechanism , where a sidecar injection is done automatically when a microservice is deployed.
 ![side-car](https://github.com/airavata-courses/Noodle/blob/master/sidecar-injection.PNG)
-3.Later,For traffic distribution we wanted multiple version deployments to route traffic and manage the traffic .Since we had kube-services only for UI, API Gateway ,Session Management , User Management we were able to create virtual services for these with only one version of the microservice being deployed, later we have deployed multiple versions of these services and have written destination rules and specified the amount of traffic to be routed to each version of the deployment .
-4.Once the traffic routing is in place, we then worked on limiting the effect of failures, networking issues by defining a set of rules for circuit breaking.
+3. Later,For traffic distribution we wanted multiple version deployments to route traffic and manage the traffic .Since we had kube-services only for UI, API Gateway ,Session Management , User Management we were able to create virtual services for these with only one version of the microservice being deployed, later we have deployed multiple versions of these services and have written destination rules and specified the amount of traffic to be routed to each version of the deployment .
+4. Once the traffic routing is in place, we then worked on limiting the effect of failures, networking issues by defining a set of rules for circuit breaking.
 ![ciruit breaking ](https://github.com/airavata-courses/Noodle/blob/master/circuit-breaking.PNG)
-5.We have tested our application with Jmeter to evaluate the various traffic management routing rules, network constraints.
+5. We have tested our application with Jmeter to evaluate the various traffic management routing rules, network constraints.
 
 ## Implementation
 
