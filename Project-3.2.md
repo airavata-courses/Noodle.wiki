@@ -45,7 +45,7 @@ We have followed the Istios official documentation for installation and understa
 
 1. [Istio Installation ](https://istio.io/docs/setup/install/istioctl/) 
 2. [Istio Sidecar](https://istio.io/docs/setup/additional-setup/sidecar-injection/) -Sidecar Injection for our deployments 
-3. [Traffic Shifting](https://istio.io/docs/concepts/traffic-management/) - We have created virtual services for our UI,API Gateway, Session Service, and User Management and routed traffic to different deployment versions, we have specified the destination rules for these deployments and added weights for each deployment version which are essentially used to route traffic .We have followed the samples provided in the documentation and implemented them accordingly.
+3. [Traffic Shifting](https://istio.io/docs/concepts/traffic-management/) - We have created virtual services for our UI,API Gateway, Session Service, and User Management and routed traffic to different deployment versions, we have specified the destination rules for these deployments and added weights for each deployment version which are essentially used to route traffic.We have followed the samples provided in the documentation and implemented them accordingly.
 4. [Circuit Breaking]( https://istio.io/docs/tasks/traffic-management/circuit-breaking/) -  After injecting sidecars, creating a gateway, virtual services and destination rules we worked on limiting the impact of failures, latency spikes, network issues by defining rules for circuit breaking which essentially limit the number of connections, number of requests per connection, allowed pending connections etc. We have followed the samples provided in the documentation and implemented them accordingly.
 5. Please find the YAML files here  -  
 a. [Destination Rules](https://github.com/airavata-courses/Noodle/blob/integration/kubedeploy/micro-dr.yaml)  
@@ -64,14 +64,17 @@ Our kiali console can be accessed at - http://149.165.168.99:32445/kiali/ <br>
 ![user](https://github.com/airavata-courses/Noodle/blob/master/user.PNG)
                  User Service
 
-[Jaeger Tracing ](https://istio.io/docs/tasks/observability/distributed-tracing/jaeger/) - We also wanted to implement the tracing feature provided by the istios for tracking requests across the application .We did try to configure jaeger for our system to trace the requests across microservices, but unfortunately we our services weren't being detected by jaeger ,so a corresponding issue has been raised . [Jaeger Issue](https://github.com/airavata-courses/Noodle/issues/84)
+[Jaeger Tracing ](https://istio.io/docs/tasks/observability/distributed-tracing/jaeger/) - We also wanted to implement the tracing feature provided by the istios for tracking requests across the application . We did try to configure jaeger for our system to trace the requests across microservices, but unfortunately  our services weren't being detected by jaeger ,so a corresponding issue has been raised. [Jaeger Issue](https://github.com/airavata-courses/Noodle/issues/84)
 
 
 ## Evaluation : 
-So, we have evaluated our results through Jmeter, where we have sent huge volumes of requests to our services and we could vizualize the traffic distribution . Initially we have restricted the number of connections for api-gateway service and later on relaxed the limit , the traffic flow and distribution changes can be observed from the images below.We have also noticed that our error rate for 3000 samples has decreased from 60 % to 37.98 % when we have routed traffic to different versions.
+1. So, we have evaluated our results through Jmeter, where we have sent huge volumes of requests to our services and we could visualize the traffic distribution. 
+2. Initially we have restricted the number of connections for api-gateway service and later on relaxed the limit, the traffic flow and distribution changes can be observed from the images below.
+3. We have also noticed that our error rate for 3000 samples has decreased from 60 % to 37.98 % when we have routed traffic to different versions.
 ![Less](https://github.com/airavata-courses/Noodle/blob/master/api-gateway.PNG) 
 
-As you can see in the above image , the traffic has been limited due to the limited number of requests allowed per connection and also a limited number of connections allowed. And , Now in the image below we can observe increase in traffic when we have relaxed the connection and request limits . 
+4. As you can see in the above image, the traffic has been limited due to the limited number of requests allowed per connection and also a limited number of connections allowed.
+5. And, Now in the image below we can observe an increase in traffic when we have relaxed the connection and request limits. 
 
 ![More](https://github.com/airavata-courses/Noodle/blob/master/api-gateway3.PNG) 
 
