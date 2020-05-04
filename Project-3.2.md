@@ -72,6 +72,7 @@ Our kiali console can be accessed at - http://149.165.168.99:32445/kiali/ <br>
 1. So, we have evaluated our results through Jmeter, where we have sent huge volumes of requests to our services and we could visualize the traffic distribution. 
 2. Initially we have restricted the number of connections for api-gateway service and later on relaxed the limit, the traffic flow and distribution changes can be observed from the images below.
 3. We have also noticed that our error rate for 3000 samples has decreased from 60 % to 37.98 % when we have routed traffic to different versions.
+![evaluation](https://github.com/airavata-courses/Noodle/blob/master/evaluation.PNG)
 ![Less](https://github.com/airavata-courses/Noodle/blob/master/api-gateway.PNG) 
 
 4. As you can see in the above image, the traffic has been limited due to the limited number of requests allowed per connection and also a limited number of connections allowed.
