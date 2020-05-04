@@ -51,7 +51,8 @@ As mentioned earlier we have observed an improvement in our error rate for 3000 
 
 ## Contribution 
 
-1.Naga Anjaneyulu - Worked on istio configuration,kiali configuration for mesh visualization, identifying the system issues and finding ways to leverage istio for resolving these issues , multiple version deployments, creating virtual services, implementing circuit breaking , designing destination rules .Have also worked on request tracing through Jaeger.
+#### Naga Anjaneyulu 
+- Worked on istio configuration,kiali configuration for mesh visualization, identifying the system issues and finding ways to leverage istio for resolving these issues , multiple version deployments, creating virtual services, implementing circuit breaking , designing destination rules .Have also worked on request tracing through Jaeger.
 
 1. [Istio Configuration](https://github.com/airavata-courses/Noodle/issues/82) 
 2. [Jaeger Configuration](https://github.com/airavata-courses/Noodle/issues/84)
@@ -61,6 +62,7 @@ As mentioned earlier we have observed an improvement in our error rate for 3000 
 6. [Multiple Versions](https://github.com/airavata-courses/Noodle/commit/e7f85f9ffd0857277737e6ad2ced1830f634f673)
 7. [Destination Rules for Traffic shifting](https://github.com/airavata-courses/Noodle/commit/a278881b9dac7756bd2096b7ff0007e3db1910ec)
 8. [Destination Rules for Circuit Breaking](https://github.com/airavata-courses/Noodle/commit/79b4bcb954d4d16eadfb33cd610158af40f9125f)
+
 
 
 2. Rutvik Parvataneni - Worked on setting up Kiali , virtual services , testing circuit breaking , implementing destination rules and testing load on services using Jmeter.
