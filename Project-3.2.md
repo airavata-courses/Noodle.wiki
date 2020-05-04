@@ -26,8 +26,8 @@ b. [Virtual Services](https://github.com/airavata-courses/Noodle/blob/integratio
 ### Additionally
 We have worked on the visualization of our mesh and also visualize the traffic flowing and the number of requests per second on a particular connection through kiali service . In these images we can observe that Uservervice has both virtual service and circuit breaking enabled as indicated by the node badges.
 Our kiali console can be accessed at - http://149.165.168.99:32445/kiali/
-*user name : admin
-*password : noodle
+**user name : admin**
+**password : noodle**
 ![Mesh](https://github.com/airavata-courses/Noodle/blob/master/mesh.PNG)
                   Service Mesh
 ![user](https://github.com/airavata-courses/Noodle/blob/master/user.PNG)
