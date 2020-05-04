@@ -25,9 +25,10 @@ The reference to the CustOS paper is here :
 Later, we also stumbled upon using kafka with service mesh, we were trying to understand if these two complement each other or does istio support kafka protocols . After discussing with the professor during the classes and some meaningful research, we were convinced to use Istio for implementing service mesh.
 
 The references to Kafka-Service mesh is here : 
-1. [Service Mesh and Cloud-Native Microservices with Apache Kafka, Kubernetes and Envoy, Istio, Linkerd](https://www.kai-waehner.de/blog/2019/09/24/cloud-native-apache-kafka-kubernetes-envoy-istio-linkerd-service-mesh/)
-2. [Kafka and The Service Mesh | Gwen Shapira, Confluent](https://www.youtube.com/watch?v=Fi292CqOm8A)
-3. [Service Mesh vs Kafka ](https://medium.com/@javier.ramos1/service-mesh-vs-kafka-f60c00044f20)
+1. [A detailed thread about Lyft trying to fund Kafka protocol support in Envoy ](https://github.com/envoyproxy/envoy/issues/2852) 
+2. [Service Mesh and Cloud-Native Microservices with Apache Kafka, Kubernetes and Envoy, Istio, Linkerd](https://www.kai-waehner.de/blog/2019/09/24/cloud-native-apache-kafka-kubernetes-envoy-istio-linkerd-service-mesh/)
+3. [Kafka and The Service Mesh | Gwen Shapira, Confluent](https://www.youtube.com/watch?v=Fi292CqOm8A)
+4. [Service Mesh vs Kafka ](https://medium.com/@javier.ramos1/service-mesh-vs-kafka-f60c00044f20)
 
 ## Methodology 
 
