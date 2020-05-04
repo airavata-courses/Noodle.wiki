@@ -43,8 +43,8 @@ The references to Kafka-Service mesh is here :
 
 We have followed the Istios official documentation for installation and understanding of various features.
 
-1. [Istio Installation ](https://istio.io/docs/setup/install/istioctl/) 
-2. [Istio Sidecar](https://istio.io/docs/setup/additional-setup/sidecar-injection/) -Sidecar Injection for our deployments 
+1. [Istio Installation ](https://istio.io/docs/setup/install/istioctl/) - Customizable Install with Istioctl.
+2. [Istio Sidecar](https://istio.io/docs/setup/additional-setup/sidecar-injection/) -Sidecar Injection for our deployments. 
 3. [Traffic Shifting](https://istio.io/docs/concepts/traffic-management/) - We have created virtual services for our UI,API Gateway, Session Service, and User Management and routed traffic to different deployment versions, we have specified the destination rules for these deployments and added weights for each deployment version which are essentially used to route traffic.We have followed the samples provided in the documentation and implemented them accordingly.
 4. [Circuit Breaking]( https://istio.io/docs/tasks/traffic-management/circuit-breaking/) -  After injecting sidecars, creating a gateway, virtual services and destination rules we worked on limiting the impact of failures, latency spikes, network issues by defining rules for circuit breaking which essentially limit the number of connections, number of requests per connection, allowed pending connections etc. We have followed the samples provided in the documentation and implemented them accordingly.
 5. Please find the YAML files here  -  
